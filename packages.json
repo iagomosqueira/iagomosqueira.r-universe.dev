@@ -4,17 +4,17 @@
     "url": "https://github.com/flr/FLCore",
     "branch": "devel"
   },
+ 
+  {
+    "package": "FLasher",
+    "url": "https://github.com/flr/FLasher",
+    "branch": "devel"
+  },
 
   {
     "package": "FLBRP",
     "url": "https://github.com/flr/FLBRP",
     "branch": "devel"
-  },
-
-  {
-    "package": "spict",
-    "url": "https://github.com/iagomosqueira/spict",
-    "subdir": "spict"
   },
 
   {
@@ -29,13 +29,7 @@
     "branch": "devel"
   },
 
-  {
-    "package": "FLasher",
-    "url": "https://github.com/flr/FLasher",
-    "branch": "devel"
-  },
-
-  {
+   {
     "package": "wmrkdown",
     "url": "https://github.com/iagomosqueira/wmrkdown"
   }
