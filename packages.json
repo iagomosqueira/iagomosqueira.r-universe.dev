@@ -24,6 +24,12 @@
   },
 
   {
+    "package": "mseviz",
+    "url": "https://github.com/flr/mseviz",
+    "branch": "devel"
+  },
+
+  {
     "package": "msemodules",
     "url": "https://github.com/flr/msemodules",
     "branch": "devel"
